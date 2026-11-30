@@ -44,9 +44,9 @@ parameters:
       verification and is not recommended.
   version:
     type: string
-    default: "0.76.1"
+    default: "0.76.2"
     description: >
-      Version of Trivy to install, such as 0.76.1. A leading "v" is
+      Version of Trivy to install, such as 0.76.2. A leading "v" is
       ignored, and environment variables are expanded.
 steps:
   - when:

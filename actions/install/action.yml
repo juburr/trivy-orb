@@ -42,8 +42,8 @@ inputs:
     default: strict
   version:
     description: >
-      Version of Trivy to install, such as 0.76.1. A leading "v" is ignored.
-    default: "0.76.1"
+      Version of Trivy to install, such as 0.76.2. A leading "v" is ignored.
+    default: "0.76.2"
 
 runs:
   using: composite
